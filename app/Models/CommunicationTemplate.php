@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class CommunicationTemplate extends Model
+{
+    protected $fillable = [
+        'code',
+        'name',
+        'category',
+        'channel',
+        'body_template',
+        'is_active',
+    ];
+
+    protected $casts = [
+        'is_active' => 'boolean',
+    ];
+}

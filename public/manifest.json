@@ -1,0 +1,24 @@
+{
+  "name": "DAVAHOME Rx POS — Pharmacy Management",
+  "short_name": "DAVAHOME POS",
+  "description": "Enterprise Pharmacy POS, Central Batch Control, GST Tax Reporting & Multi-Outlet Inventory System",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#16833B",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/assets/images/davahome_logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/images/davahome_logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
